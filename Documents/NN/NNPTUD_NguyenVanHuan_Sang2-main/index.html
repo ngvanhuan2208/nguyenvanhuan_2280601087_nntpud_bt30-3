@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Sản Phẩm</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>HỆ THỐNG QUẢN LÝ SẢN PHẨM</h1>
+        
+        <!-- Câu 2: Danh sách tất cả sản phẩm -->
+        <section class="section">
+            <h2>Danh Sách Tất Cả Sản Phẩm</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tên</th>
+                        <th>Giá</th>
+                        <th>Số lượng</th>
+                        <th>Danh mục</th>
+                        <th>Trạng thái</th>
+                        <th>Giá trị kho</th>
+                    </tr>
+                </thead>
+                <tbody id="allProducts">
+                    <!-- Dữ liệu sẽ được load từ server -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Câu 3: Name và Price -->
+        <section class="section">
+            <h2>Danh Sách Tên và Giá</h2>
+            <ul class="product-list" id="nameAndPrice">
+                <!-- Dữ liệu sẽ được load từ server -->
+            </ul>
+        </section>
+
+        <!-- Câu 4: Sản phẩm còn hàng -->
+        <section class="section">
+            <h2>Sản Phẩm Còn Hàng (quantity > 0)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tên</th>
+                        <th>Giá</th>
+                        <th>Số lượng</th>
+                        <th>Danh mục</th>
+                    </tr>
+                </thead>
+                <tbody id="inStockProducts">
+                    <!-- Dữ liệu sẽ được load từ server -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Câu 5: Kiểm tra sản phẩm đắt -->
+        <section class="section">
+            <h2>Có Sản Phẩm Giá Trên 30 Triệu?</h2>
+            <div class="result-box">
+                <p id="hasExpensive" class="yes">✓ CÓ</p>
+            </div>
+        </section>
+
+        <!-- Câu 6: Kiểm tra Accessories -->
+        <section class="section">
+            <h2>Tất Cả Accessories Đang Bán?</h2>
+            <div class="result-box">
+                <p id="allAccessories" class="no">✗ KHÔNG</p>
+            </div>
+        </section>
+
+        <!-- Câu 7: Tổng giá trị kho -->
+        <section class="section">
+            <h2>Tổng Giá Trị Kho Hàng</h2>
+            <div class="result-box total-value">
+                <p id="totalValue">0 VNĐ</p>
+            </div>
+        </section>
+
+        <!-- Câu 8: Duyệt mảng -->
+        <section class="section">
+            <h2>Tên - Danh Mục - Trạng Thái</h2>
+            <ul class="product-list" id="productDetails">
+                <!-- Dữ liệu sẽ được load từ server -->
+            </ul>
+        </section>
+
+        <!-- Câu 9: Thuộc tính -->
+        <section class="section">
+            <h2>Thuộc Tính Sản Phẩm</h2>
+            <ul class="product-list" id="productProperties">
+                <!-- Dữ liệu sẽ được load từ server -->
+            </ul>
+        </section>
+
+        <!-- Câu 10: Sản phẩm đang bán và còn hàng -->
+        <section class="section">
+            <h2>Sản Phẩm Đang Bán và Còn Hàng</h2>
+            <ul class="product-list" id="availableProducts">
+                <!-- Dữ liệu sẽ được load từ server -->
+            </ul>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Trang đã load. Vui lòng chạy ProductServlet.java để xem dữ liệu.');
+        });
+    </script>
+</body>
+</html>
+
